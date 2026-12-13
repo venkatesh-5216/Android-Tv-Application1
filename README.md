@@ -137,25 +137,25 @@ app/
 ## Screenshots
 
 ### Profile Selection
-![Profile Selection](screenshots/profile-selection.png)
+![Profile Selection](screenshots/Profile%20Selection.png)
 
 ### Home Screen
-![Home Screen](screenshots/home-screen.png)
+![Home Screen](screenshots/Home%20Screen.png)
 
 ### Movie Details
-![Movie Details](screenshots/movie-details.png)
+![Movie Details](screenshots/Movie%20Details.png)
 
 ### TV Show Details
-![TV Show Details](screenshots/tv-details.png)
+![TV Show Details](screenshots/TV%20Show%20Details.png)
 
 ### Seasons and Episodes
-![Seasons and Episodes](screenshots/seasons-episodes.png)
+![Seasons and Episodes](screenshots/Seasons%20and%20Episodes.png)
 
 ### Native Video Player
-![Native Video Player](screenshots/video-player.png)
+![Native Video Player](screenshots/Video%20Playing.png)
 
 ### My List
-![My List](screenshots/my-list.png)
+![My List](screenshots/My%20List.png)
 
 
 ## Platform
